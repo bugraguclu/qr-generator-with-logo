@@ -1,9 +1,8 @@
-# QR Logo Generator
+# QR Generator with Logo
 
 A browser-based tool that generates QR codes with a company logo embedded in the center. Built with vanilla JavaScript and the HTML5 Canvas API — no frameworks, no build step, no server.
 
 **[Live demo](https://bugraguclu.github.io/qr-generator-with-logo/)**
-
 
 ## Examples
 
@@ -14,8 +13,6 @@ The white backing is generated from each logo's own alpha channel, so it follows
 | Oval emblem | Irregular contour | Solid mark |
 |-------------|-------------------|------------|
 | ![QR with oval logo](docs/images/output-oval-logo.png) | ![QR with irregular logo](docs/images/output-irregular-logo.png) | ![QR with solid logo](docs/images/output-solid-logo.png) |
-
-
 
 ## Features
 
@@ -37,7 +34,7 @@ The white backing is generated from each logo's own alpha channel, so it follows
 
 ## Usage
 
-Open `index.html` in any modern browser, or use the [live demo](https://KULLANICI-ADIN.github.io/qr-logo-generator/). Enter a destination URL, upload a logo (transparent PNG recommended), adjust the size, and hit **Generate**.
+Open `index.html` in any modern browser, or use the [live demo](https://bugraguclu.github.io/qr-generator-with-logo/). Enter a destination URL, upload a logo (transparent PNG recommended), adjust the size, and hit **Generate**.
 
 ## Tech
 
